@@ -12251,380 +12251,244 @@ Hover
     font-size:18px;
 
     line-height:1.75;
-  /* =========================================
-   WEBLINCH - GLOBAL BUTTON FIX
-   Prevent buttons from resizing when clicked
-   ========================================= */
-
-.hero-btn,
-.hero-btn-outline,
-.pricing-btn,
-.featured-btn,
-.btn.hero-btn,
-.btn.hero-btn-outline,
-.btn.pricing-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    box-sizing: border-box;
-
-    min-height: 52px;
-
-    padding: 14px 28px;
-
-    border-radius: 12px;
-
-    font-size: 1rem;
-    font-weight: 700;
-    line-height: 1.2;
-
-    text-decoration: none;
-
-    white-space: nowrap;
-
-    cursor: pointer;
-
-    transition:
-        background-color .25s ease,
-        color .25s ease,
-        border-color .25s ease,
-        box-shadow .25s ease,
-        transform .25s ease;
-
-    /* Prevent Bootstrap/browser focus from changing dimensions */
-    outline: none !important;
-
-    /* Keep dimensions stable */
-    transform-origin: center;
-}
-
-
-/* =========================================
-   BLUE PRIMARY BUTTON
-   ========================================= */
-
-.hero-btn,
-.btn.hero-btn {
-    background: #4285F4 !important;
-    border: 2px solid #4285F4 !important;
-    color: #ffffff !important;
-}
-
-
-/* Hover */
-
-.hero-btn:hover,
-.btn.hero-btn:hover {
-    background: #3367D6 !important;
-    border-color: #3367D6 !important;
-    color: #ffffff !important;
-
-    transform: translateY(-2px);
-
-    box-shadow: 0 10px 24px rgba(66, 133, 244, .25);
-}
-
-
-/* =========================================
-   CLICK / ACTIVE STATE
-   IMPORTANT BUG FIX
-   ========================================= */
-
-.hero-btn:active,
-.hero-btn.active,
-.btn.hero-btn:active,
-.btn.hero-btn.active {
-    background: #3367D6 !important;
-    border-color: #3367D6 !important;
-    color: #ffffff !important;
-
-    /*
-       Only a tiny movement.
-       NEVER allow Bootstrap to resize the button.
-    */
-    transform: translateY(0) !important;
-
-    padding: 14px 28px !important;
-
-    min-height: 52px !important;
-
-    box-shadow: 0 5px 12px rgba(66, 133, 244, .20) !important;
-}
-
-
-/* =========================================
-   FOCUS STATE
-   ========================================= */
-
-.hero-btn:focus,
-.hero-btn:focus-visible,
-.btn.hero-btn:focus,
-.btn.hero-btn:focus-visible {
-    outline: none !important;
-
-    background: #4285F4 !important;
-    border-color: #4285F4 !important;
-
-    color: #ffffff !important;
-
-    /*
-       Focus ring instead of changing size
-    */
-    box-shadow:
-        0 0 0 3px rgba(66, 133, 244, .18),
-        0 8px 20px rgba(66, 133, 244, .18) !important;
-
-    transform: none;
-}
-
-
-/* =========================================
-   OUTLINE BUTTON
-   ========================================= */
-
-.hero-btn-outline,
-.btn.hero-btn-outline {
-    background: #ffffff !important;
-
-    border: 2px solid #4285F4 !important;
-
-    color: #4285F4 !important;
-}
-
-
-.hero-btn-outline:hover,
-.btn.hero-btn-outline:hover {
-    background: #4285F4 !important;
-
-    border-color: #4285F4 !important;
-
-    color: #ffffff !important;
-
-    transform: translateY(-2px);
-
-    box-shadow: 0 10px 24px rgba(66, 133, 244, .20);
-}
-
-
-.hero-btn-outline:active,
-.hero-btn-outline.active,
-.btn.hero-btn-outline:active,
-.btn.hero-btn-outline.active {
-    background: #3367D6 !important;
-
-    border-color: #3367D6 !important;
-
-    color: #ffffff !important;
-
-    transform: translateY(0) !important;
-
-    padding: 14px 28px !important;
-
-    min-height: 52px !important;
-}
-
-
-.hero-btn-outline:focus,
-.hero-btn-outline:focus-visible,
-.btn.hero-btn-outline:focus,
-.btn.hero-btn-outline:focus-visible {
-    outline: none !important;
-
-    box-shadow:
-        0 0 0 3px rgba(66, 133, 244, .18) !important;
-}
-
-
-/* =========================================
-   PRICING BUTTONS
-   ========================================= */
-
-.pricing-btn,
-.btn.pricing-btn {
-    box-sizing: border-box;
-
-    min-height: 50px;
-
-    padding: 13px 24px;
-
-    border-radius: 12px;
-
-    background: #4285F4 !important;
-
-    border: 2px solid #4285F4 !important;
-
-    color: #ffffff !important;
-
-    display: inline-flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    font-weight: 700;
-
-    line-height: 1.2;
-
-    transition:
-        background-color .25s ease,
-        border-color .25s ease,
-        color .25s ease,
-        box-shadow .25s ease,
-        transform .25s ease;
-}
-
-
-.pricing-btn:hover,
-.btn.pricing-btn:hover {
-    background: #3367D6 !important;
-
-    border-color: #3367D6 !important;
-
-    color: #ffffff !important;
-
-    transform: translateY(-2px);
-
-    box-shadow: 0 10px 24px rgba(66, 133, 244, .22);
-}
-
-
-.pricing-btn:active,
-.pricing-btn.active,
-.btn.pricing-btn:active,
-.btn.pricing-btn.active {
-    transform: translateY(0) !important;
-
-    min-height: 50px !important;
-
-    padding: 13px 24px !important;
-
-    background: #3367D6 !important;
-
-    border-color: #3367D6 !important;
-}
-
-
-.pricing-btn:focus,
-.pricing-btn:focus-visible,
-.btn.pricing-btn:focus,
-.btn.pricing-btn:focus-visible {
-    outline: none !important;
-
-    box-shadow:
-        0 0 0 3px rgba(66, 133, 244, .18) !important;
-}
-
-
-/* =========================================
-   FEATURED PRICING BUTTON
-   ========================================= */
-
-.featured-btn,
-.btn.featured-btn {
-    background: #4285F4 !important;
-
-    border-color: #4285F4 !important;
-
-    color: #ffffff !important;
-}
-
-
-.featured-btn:hover,
-.btn.featured-btn:hover {
-    background: #3367D6 !important;
-
-    border-color: #3367D6 !important;
-
-    color: #ffffff !important;
-}
-
-
-/* =========================================
-   BUTTON ICON
-   Prevent icon movement from changing size
-   ========================================= */
-
-.hero-btn i,
-.hero-btn-outline i,
-.pricing-btn i,
-.featured-btn i {
-    display: inline-block;
-
-    flex-shrink: 0;
-
-    margin-left: 8px;
-
-    transition: transform .25s ease;
-}
-
-
-.hero-btn:hover i,
-.hero-btn-outline:hover i,
-.pricing-btn:hover i,
-.featured-btn:hover i {
-    transform: translateX(3px);
-}
-
-
-/* =========================================
-   FULL WIDTH BUTTON
-   Your contact form uses w-100
-   ========================================= */
-
-.hero-btn.w-100,
-.btn.hero-btn.w-100 {
-    width: 100% !important;
-
-    min-height: 54px;
-
-    box-sizing: border-box;
-}
-
-
-/* =========================================
-   MOBILE
-   ========================================= */
-
-@media (max-width: 576px) {
-
-    .hero-btn,
-    .hero-btn-outline,
-    .pricing-btn,
-    .featured-btn,
-    .btn.hero-btn,
-    .btn.hero-btn-outline,
-    .btn.pricing-btn {
-        min-height: 50px;
-
-        padding: 13px 22px;
-
-        border-radius: 12px;
-
-        font-size: .95rem;
-    }
-
-    .hero-btn:active,
-    .hero-btn.active,
-    .btn.hero-btn:active,
-    .btn.hero-btn.active {
-        min-height: 50px !important;
-
-        padding: 13px 22px !important;
-    }
-
-    .pricing-btn:active,
-    .pricing-btn.active,
-    .btn.pricing-btn:active,
-    .btn.pricing-btn.active {
-        min-height: 50px !important;
-
-        padding: 13px 22px !important;
-    }
-
-}
-
+  
     color:#6B7280;
 
     margin-bottom:32px;
+}
+/* =====================================================
+   FINAL BUTTON CLICK FIX
+   Prevent blue buttons from visually growing/shrinking
+   ===================================================== */
+
+.btn.hero-btn,
+.btn.pricing-btn,
+.btn.testimonial-btn,
+a.hero-btn,
+a.pricing-btn,
+a.testimonial-btn,
+button.hero-btn,
+button.pricing-btn,
+button.testimonial-btn {
+
+    box-sizing: border-box !important;
+
+    transform: none !important;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease !important;
+
+    outline: none !important;
+
+    border: 2px solid transparent !important;
+
+    margin: 0 !important;
+}
+
+
+/* ================================
+   NORMAL BLUE BUTTON
+   ================================ */
+
+.btn.hero-btn,
+.btn.pricing-btn,
+.btn.testimonial-btn {
+
+    background: #4285F4 !important;
+
+    color: #ffffff !important;
+
+    border-color: #4285F4 !important;
+
+    box-shadow: 0 8px 20px rgba(66,133,244,.20) !important;
+}
+
+
+/* ================================
+   HOVER
+   ================================ */
+
+.btn.hero-btn:hover,
+.btn.pricing-btn:hover,
+.btn.testimonial-btn:hover {
+
+    background: #2F6FE4 !important;
+
+    color: #ffffff !important;
+
+    border-color: #2F6FE4 !important;
+
+    transform: none !important;
+
+    box-shadow: 0 8px 20px rgba(66,133,244,.25) !important;
+}
+
+
+/* ================================
+   CLICK / ACTIVE
+   ================================ */
+
+.btn.hero-btn:active,
+.btn.pricing-btn:active,
+.btn.testimonial-btn:active {
+
+    background: #2F6FE4 !important;
+
+    color: #ffffff !important;
+
+    border-color: #2F6FE4 !important;
+
+    transform: none !important;
+
+    box-shadow: 0 8px 20px rgba(66,133,244,.25) !important;
+
+    outline: none !important;
+}
+
+
+/* ================================
+   FOCUS AFTER CLICK
+   THIS IS THE IMPORTANT PART
+   ================================ */
+
+.btn.hero-btn:focus,
+.btn.hero-btn:focus-visible,
+.btn.pricing-btn:focus,
+.btn.pricing-btn:focus-visible,
+.btn.testimonial-btn:focus,
+.btn.testimonial-btn:focus-visible {
+
+    background: #4285F4 !important;
+
+    color: #ffffff !important;
+
+    border-color: #4285F4 !important;
+
+    transform: none !important;
+
+    outline: none !important;
+
+    box-shadow: 0 8px 20px rgba(66,133,244,.20) !important;
+}
+
+
+/* ================================
+   FOCUS + HOVER
+   ================================ */
+
+.btn.hero-btn:focus:hover,
+.btn.pricing-btn:focus:hover,
+.btn.testimonial-btn:focus:hover {
+
+    background: #2F6FE4 !important;
+
+    color: #ffffff !important;
+
+    border-color: #2F6FE4 !important;
+
+    transform: none !important;
+
+    box-shadow: 0 8px 20px rgba(66,133,244,.25) !important;
+}
+
+
+/* ================================
+   CONTACT FORM BUTTON
+   ================================ */
+
+.contact-form .hero-btn,
+.contact-form .hero-btn:active,
+.contact-form .hero-btn:focus,
+.contact-form .hero-btn:focus-visible {
+
+    width: 100% !important;
+
+    box-sizing: border-box !important;
+
+    transform: none !important;
+
+    padding: 16px 30px !important;
+
+    min-height: 56px !important;
+
+    margin: 0 !important;
+}
+
+
+/* ================================
+   REMOVE BOOTSTRAP CLICK EFFECT
+   ================================ */
+
+.btn-check:focus + .btn,
+.btn:focus {
+
+    outline: none !important;
+}
+
+
+/* ================================
+   MOBILE
+   ================================ */
+
+@media (max-width: 576px) {
+
+    .btn.hero-btn,
+    .btn.pricing-btn,
+    .btn.testimonial-btn {
+
+        transform: none !important;
+    }
+
+    .btn.hero-btn:active,
+    .btn.hero-btn:focus,
+    .btn.pricing-btn:active,
+    .btn.pricing-btn:focus,
+    .btn.testimonial-btn:active,
+    .btn.testimonial-btn:focus {
+
+        transform: none !important;
+    }
+}
+/* =========================================
+   FINAL ROUNDED BUTTON FIX
+   ========================================= */
+
+.btn.hero-btn,
+.btn.pricing-btn,
+.btn.testimonial-btn,
+.contact-form .hero-btn {
+
+    border-radius: 999px !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* Keep rounded on every state */
+
+.btn.hero-btn:hover,
+.btn.hero-btn:active,
+.btn.hero-btn:focus,
+.btn.hero-btn:focus-visible,
+
+.btn.pricing-btn:hover,
+.btn.pricing-btn:active,
+.btn.pricing-btn:focus,
+.btn.pricing-btn:focus-visible,
+
+.btn.testimonial-btn:hover,
+.btn.testimonial-btn:active,
+.btn.testimonial-btn:focus,
+.btn.testimonial-btn:focus-visible,
+
+.contact-form .hero-btn:hover,
+.contact-form .hero-btn:active,
+.contact-form .hero-btn:focus,
+.contact-form .hero-btn:focus-visible {
+
+    border-radius: 999px !important;
+
+    transform: none !important;
 }
